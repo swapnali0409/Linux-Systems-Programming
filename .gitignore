@@ -1,0 +1,12 @@
+day01/file_demo
+day01/read_demo
+day01/seek_demo
+day01/append_demo
+day01/buffer_demo
+day01/dup_demo
+day01/redirect_demo
+
+*.o
+*.log
+*.out
+day*/*.txt
