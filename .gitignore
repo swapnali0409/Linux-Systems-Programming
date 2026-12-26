@@ -10,3 +10,13 @@ day01/redirect_demo
 *.log
 *.out
 day*/*.txt
+# Kernel programming build artifacts
+*.ko
+*.o
+*.mod
+*.mod.c
+.*.cmd
+Module.symvers
+modules.order
+.tmp_versions/
+kernel_programming/03_character_driver/user_app
