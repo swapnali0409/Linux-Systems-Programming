@@ -85,3 +85,12 @@ and shell job control.
 
 - [Source code](day02/)
 - [Detailed documentation](docs/Day02_Process_Management.md)
+
+## Day 03 - Multithreading, Synchronization and IPC
+
+POSIX threads, race conditions, mutexes, semaphores,
+condition variables, producer-consumer queues, deadlock
+prevention and Linux IPC mechanisms.
+
+- [Source code](day03/)
+- [Detailed documentation](docs/Day03_Multithreading_and_IPC.md)
