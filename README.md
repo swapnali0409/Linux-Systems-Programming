@@ -76,3 +76,12 @@ Pune Institute of Computer Technology (PICT)
 Under active development.
 This repository will be updated as I complete new topics
 and practical experiments.
+
+## Day 02 - Process Management
+
+Linux process creation, Copy-on-Write, process synchronization,
+zombie and orphan processes, exec(), signals, graceful shutdown
+and shell job control.
+
+- [Source code](day02/)
+- [Detailed documentation](docs/Day02_Process_Management.md)
