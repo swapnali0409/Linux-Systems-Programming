@@ -94,3 +94,12 @@ prevention and Linux IPC mechanisms.
 
 - [Source code](day03/)
 - [Detailed documentation](docs/Day03_Multithreading_and_IPC.md)
+
+## Day 04 - Memory Management, Networking and Debugging
+
+Linux process memory, dynamic allocation, virtual memory,
+demand paging, TCP/UDP socket programming, nonblocking I/O,
+I/O multiplexing and debugging tools.
+
+- [Source code](day04/)
+- [Detailed documentation](docs/Day04_Memory_Networking_and_Debugging.md)
